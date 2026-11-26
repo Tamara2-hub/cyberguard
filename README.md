@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ====    WHAT IS A CYBERGUARD===
 A cyberguard is a begineer Python Cybersecuirty project designed to simulate basic account security monitoring
 
@@ -35,3 +36,6 @@ Run the program using python3 cyberguard.py
 Enter the requested account information when prompted.
 
 CyberGuard will analyse the information and display the final security report.
+=======
+# cyberguard
+>>>>>>> 192b28da55ee1504cb75a92af4a28521ca4c1967
